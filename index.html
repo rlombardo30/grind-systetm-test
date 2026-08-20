@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Grind - Visual Rule Tests</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>GRIND</h1>
+    <p>Visual Rule Tests — Self as System</p>
+
+    <!-- TEST 1 -->
+    <section>
+        <h2>Test 1: Sigil Seed</h2>
+        <canvas id="canvas1" width="600" height="400"></canvas>
+
+        <p>
+            The rule is that Grind always uses the same basic circular shape.
+            I tested whether the sigil could stay simple and recognizable.
+            I kept the shape the same because changing it would break the system.
+        </p>
+    </section>
+
+    <!-- TEST 2 -->
+    <section>
+        <h2>Test 2: Behavior Rule</h2>
+        <canvas id="canvas2" width="600" height="400"></canvas>
+
+        <p>
+            The rule is that the sigil moves toward the mouse without moving
+            faster than the mouse. I tested whether the movement felt clear.
+            I slowed the movement down so the rule was easier to see.
+        </p>
+    </section>
+
+    <!-- TEST 3 -->
+    <section>
+        <h2>Test 3: Gesture Language</h2>
+        <canvas id="canvas3" width="600" height="400"></canvas>
+
+        <p>
+            The rule is that moving the mouse controls the sigil's movement.
+            When the mouse gets close, the sigil pulses larger once.
+            I kept the mouse as the main input so the interaction stays simple.
+        </p>
+    </section>
+
+    <!-- TEST 4 -->
+    <section>
+        <h2>Test 4: Atmosphere Constraint</h2>
+        <canvas id="canvas4" width="600" height="400"></canvas>
+
+        <p>
+            The rule is that the system uses only white and dark colors with
+            no gradients. I added simple trails to show movement without adding
+            random shapes or extra effects.
+        </p>
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
